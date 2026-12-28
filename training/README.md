@@ -35,6 +35,12 @@ For each module:
 4. Ask a peer to critique it.
 5. Record what changed in your thinking and what evidence you still need.
 
+## Additional capability development
+
+- [Role-based AI agents](../agents/README.md)
+- [Portable product skills](../skills/README.md)
+- [Banking and fintech case studies](../case-studies/README.md)
+
 ## Training and certification resources
 
 Certifications are optional signals, not substitutes for demonstrated product outcomes. Check current syllabus, exam version, pricing and prerequisites with the provider.
