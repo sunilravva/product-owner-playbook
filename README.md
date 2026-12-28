@@ -21,6 +21,7 @@ The goal is not to generate more documents. It is to help product professionals 
 - [How to use this playbook](docs/GETTING-STARTED.md)
 - [Product role operating model](docs/PRODUCT-ROLE-OPERATING-MODEL.md)
 - [AI prompt library](prompts/README.md)
+- [Copy-ready external AI prompt repositories: Top 10](resources/COPY-READY-AI-PROMPT-REPOSITORIES.md)
 - [Prompt writing guide](prompts/PROMPT-ENGINEERING-GUIDE.md)
 - [Templates and artefacts](templates/README.md)
 - [Training curriculum](training/README.md)
