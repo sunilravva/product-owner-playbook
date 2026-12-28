@@ -1,0 +1,3 @@
+Metric,Type,Purpose,Formula / Definition,Population / Segment,Baseline,Target / Threshold,Source,Owner,Cadence,Guardrail / Caveat,Action if Off Track
+Application completion rate,Outcome,Understand completion for eligible applicants,Completed eligible applications / eligible starts,Eligible digital applications,[Baseline],[Target],[Approved source],[Owner],Weekly,Do not reward ineligible approvals,Investigate stage-level drop-off
+[Metric],[Outcome / Input / Diagnostic / Guardrail],[Purpose],[Numerator / Denominator],[Population],[Baseline],[Target],[Source],[Owner],[Cadence],[Caveat],[Action]
