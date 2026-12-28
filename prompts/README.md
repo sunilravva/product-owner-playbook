@@ -16,6 +16,10 @@ Prompts are grouped by product workflow. Use the context packet in [Getting star
 | [10 AI product management](10-ai-product-management.md) | AI use cases, model evaluation, governance and monitoring |
 | [11 Career and team development](11-career-and-team-development.md) | Competencies, coaching, interview preparation |
 
+## External copy-ready prompt libraries
+
+Want prompts written by other PM practitioners that you can open, copy, customise and run directly? Start with the [Top 10 Copy-ready AI Prompt Repositories](../resources/COPY-READY-AI-PROMPT-REPOSITORIES.md). It links to actual prompt files and catalogues, not just generic project homepages.
+
 ## Prompt quality checklist
 
 A useful prompt gives the assistant a role, context, task, constraints, evidence, output structure and validation criteria. Ask it to identify unknowns rather than invent them. See [Prompt Engineering Guide](PROMPT-ENGINEERING-GUIDE.md).
