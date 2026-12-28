@@ -18,3 +18,7 @@ Templates are starting points. Tailor governance, risk, legal, security and oper
 | [API product brief](api-product-brief.md) | Treat APIs as products for consumers |
 | [Release readiness](release-readiness.md) | Check evidence before a release |
 | [Retrospective action](retrospective-action.md) | Convert learning into owned improvement |
+
+## Office-ready downloads
+
+See [Excel-compatible CSV, Word-ready and PowerPoint-ready templates](office/README.md) for files that can be opened or adapted in common Office applications.
