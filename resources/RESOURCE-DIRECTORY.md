@@ -1,36 +1,34 @@
 # Curated Product Owner and Product Manager resource directory
 
-This directory points to external resources. It is intentionally curated rather than claiming to list every resource on the internet. Check each source for current availability, maintenance, pricing and licence before relying on it.
+This directory points to external resources. It is intentionally curated rather than claiming to list every resource on the internet. Links in sections A and B were checked against GitHub on 2026-12-28. Course availability, pricing, provider content and licence terms can change, so confirm at the source before relying on or reusing material.
 
-## A. GitHub repositories already in the owner's ecosystem
+## A. GitHub repositories in the owner's ecosystem
+
+These projects are separate repositories, not copied into this playbook. Some are works in progress; inspect each README for its current scope.
 
 | Repository | Potential value | Link |
 |---|---|---|
-| pm-skills | AI operating system / PM skills and chained workflows; inspect upstream attribution and licence | https://github.com/sunilravva/pm-skills |
-| cursor-pm-course | Product management learning in Cursor workflows | https://github.com/sunilravva/cursor-pm-course |
+| pm-skills | AI operating system / product management skills and workflows | https://github.com/sunilravva/pm-skills |
+| cursor-pm-course | Product management learning using Cursor workflows | https://github.com/sunilravva/cursor-pm-course |
 | Product-Agent-CoPilot | Product agent / copilot experimentation | https://github.com/sunilravva/Product-Agent-CoPilot |
 | pm-po-agent | Product Owner and PM agent workflows | https://github.com/sunilravva/pm-po-agent |
 | Product-Interview-Copilot | Product interview preparation and practice | https://github.com/sunilravva/Product-Interview-Copilot |
 | builders-bible | Builder and product creation resources | https://github.com/sunilravva/builders-bible |
-| awesome-agent-skills | Agent skill discovery (private repository; account access required) | https://github.com/sunilravva/awesome-agent-skills |
 | build-better-think-broader | Product and technology thought leadership | https://github.com/sunilravva/build-better-think-broader |
+| awesome-agent-skills | Agent skill discovery (private repository; account access required) | https://github.com/sunilravva/awesome-agent-skills |
 
-## B. GitHub prompt and toolkit projects mentioned in the initial research
+## B. Verified external GitHub repositories
 
-The links below are candidates for review, not endorsements. Confirm repository existence, activity, exact contents and licence before copying or recommending specific files. Some earlier-discovered names may have changed or may be unavailable.
+The repositories below were confirmed to exist and their README files were reviewed on 2026-12-28. This confirms the repository and its broad purpose, not the quality or suitability of every included asset.
 
-| Project / search target | Potential value | Link |
+| Repository | What its README describes | Link |
 |---|---|---|
-| Product Manager Prompts (Dean Peters) | Prompt collection for product work | https://github.com/deanpeters/product-manager-prompts |
-| PM prompt library (Aakash Gupta) | Practical PM prompt examples | https://github.com/aakashgupta/pm-prompts |
-| AI Product Manager Toolkit | AI PM templates and workflows | https://github.com/AI-Product-Manager/ai-product-manager-toolkit |
-| PM Skills Marketplace | Reusable PM skills and workflows | https://github.com/phuryn/pm-skills |
-| Product Owner Toolkit | PO templates and practices | https://github.com/JijoyPoulose/PRODUCT-OWNER-TOOLKIT |
-| Software Product Management Kit | Product strategy and execution materials | https://github.com/iamdurjoybarua/Software-Product-Management-Kit |
-| PM mentorship portfolio | Product management templates | https://github.com/ciphermichael/product-manager-mentorship-portfolio |
-| AI PM Prompt Playbook | AI-supported PM workflow examples | https://github.com/gitwith-charles/PM-AI-Prompt-Playbook |
-
-**Important:** GitHub paths are case-sensitive in practice and repositories can be renamed, deleted or made private. If a link fails, use GitHub search by project name rather than assuming the project no longer exists.
+| Product Manager Prompts (Dean Peters) | 119 practical prompt assets for AI-assisted product management; README states CC BY-NC-SA 4.0. Link only; check its licence before reuse. | https://github.com/deanpeters/product-manager-prompts |
+| PM Skills Marketplace (Phuryn) | Reusable product management skills and chained workflows; upstream README states MIT licence. | https://github.com/phuryn/pm-skills |
+| Product Owner Toolkit (Jijoy Poulose) | Tool-agnostic PO operating kit, templates, quality gates, automation and flow measures. | https://github.com/JijoyPoulose/PRODUCT-OWNER-TOOLKIT |
+| Software Product Management Kit (Durjoy Barua) | Starter templates for product vision, strategy, personas, user stories and roadmaps. | https://github.com/iamdurjoybarua/Software-Product-Management-Kit |
+| Product Management Mentorship Portfolio (Cipher Michael) | Structured mentorship programme, weekly curriculum, portfolio projects, scenarios and templates. | https://github.com/ciphermichael/product-manager-mentorship-portfolio |
+| AI PM Prompt Library (Git with Charles) | Prompt collections for PRDs, user research, competitive analysis, strategy and feature specifications. | https://github.com/gitwith-charles/PM-AI-Prompt-Playbook |
 
 ## C. Product Owner and Agile learning
 
@@ -60,9 +58,9 @@ The links below are candidates for review, not endorsements. Confirm repository 
 
 | Provider | Focus | Link |
 |---|---|---|
-| OpenAI prompting guide | Prompting best practices for OpenAI models | https://platform.openai.com/docs/guides/prompt-engineering |
-| Anthropic prompting guide | Prompt engineering for Claude | https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview |
-| Google AI prompting guide | Prompt design and Gemini resources | https://ai.google.dev/gemini-api/docs/prompting-strategies |
+| OpenAI documentation | Prompting and model documentation | https://platform.openai.com/docs/ |
+| Anthropic documentation | Claude prompting and model documentation | https://docs.anthropic.com/ |
+| Google AI for Developers | Gemini prompting and API resources | https://ai.google.dev/ |
 | Microsoft Learn | Generative AI learning paths | https://learn.microsoft.com/training/ |
 | DeepLearning.AI | Short courses on generative AI and AI engineering | https://www.deeplearning.ai/short-courses/ |
 
@@ -76,6 +74,10 @@ The links below are candidates for review, not endorsements. Confirm repository 
 | Thoughtworks Technology Radar | Technology trends and assessment | https://www.thoughtworks.com/radar |
 | Martin Fowler | Software architecture and engineering practices | https://martinfowler.com/ |
 
-## Review status
+## Review status and limitations
 
-Last curated: 2026-12-28. Link reachability, free/paid status, course availability and repository activity should be checked at the point of use. Suggest changes through a pull request.
+- GitHub repositories in sections A and B were checked through GitHub on 2026-12-28.
+- External course/provider links are maintained as navigation references; fee and access status are not asserted here.
+- A repository existing does not mean its content is endorsed, maintained, secure or appropriate for commercial reuse.
+- Third-party content remains subject to its own licence and terms. In particular, the Dean Peters README displays CC BY-NC-SA 4.0, which restricts commercial reuse.
+- Suggest corrections and new resources through a pull request.
