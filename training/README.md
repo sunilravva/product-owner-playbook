@@ -19,6 +19,13 @@ This is a modular self-study path. It combines practical work with external lear
 | 11. Data and AI products | Data contracts, AI evaluation, governance and operations | Data/AI product canvas |
 | 12. Product leadership | Operating models, portfolio strategy and coaching | 90-day leadership plan |
 
+## Supporting learning assets
+
+- [Product Owner and PM skills matrix](product-owner-skills-matrix.md)
+- [30-60-90 day learning plan](30-60-90-learning-plan.md)
+- [Capstone project guide](capstone-project-guide.md)
+- [External training and certification directory](../resources/TRAINING-AND-CERTIFICATIONS.md)
+
 ## How to study
 
 For each module:
@@ -30,4 +37,4 @@ For each module:
 
 ## Training and certification resources
 
-See [official courses and learning paths](../resources/TRAINING-AND-CERTIFICATIONS.md). Certifications are optional signals, not substitutes for demonstrated product outcomes.
+Certifications are optional signals, not substitutes for demonstrated product outcomes. Check current syllabus, exam version, pricing and prerequisites with the provider.
