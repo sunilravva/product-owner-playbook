@@ -1,0 +1,3 @@
+ID,Epic / Theme,User Story / Work Item,User / Consumer,Outcome / Value,Priority,Status,Owner,Target Sprint / Window,Dependency,Acceptance Criteria,Notes
+EX-001,Improve onboarding,"As an applicant, I want to save progress so I can continue later.",Prospective customer,Reduce avoidable re-entry,High,Not Started,[Owner],[Window],Identity verification,[Observable acceptance criteria],Illustrative example; replace
+[ID],[Theme],[Story / work item],[User],[Expected outcome],[Priority],[Status],[Owner],[Window],[Dependency],[Acceptance criteria],
