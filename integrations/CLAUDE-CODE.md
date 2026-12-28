@@ -2,13 +2,14 @@
 
 Claude Code supports project- and user-level instruction patterns. Its feature set and paths can evolve, so check Anthropic's latest documentation before standardising team setup.
 
-## Use a playbook skill
+## Ready-to-use skills in this repository
+
+Six Claude Code-compatible skills are already included under `.claude/skills/`: Product Owner, Product Manager, Product Discovery, Backlog Refinement, Product Analytics, and Platform/Data Product.
 
 1. Clone or download this repository.
-2. Choose a skill under `skills/`.
-3. Copy its folder into your project's `.claude/skills/` directory (or the appropriate user-level skills directory for your installation).
-4. Keep the `SKILL.md` file and its frontmatter intact.
-5. Open Claude Code in the relevant project and test with a small task.
+2. Copy the desired skill folder from `.claude/skills/` into the corresponding `.claude/skills/` directory in your project (or your supported user-level skills directory).
+3. Keep the `SKILL.md` file and its frontmatter intact.
+4. Open Claude Code in the relevant project and test with a small task.
 
 Example project structure:
 
