@@ -1,0 +1,3 @@
+ID,Type,Description,Cause / Context,Impact,Likelihood,Severity,Response / Mitigation,Owner,Due / Review Date,Status
+R-001,Risk,Freshness delays may affect downstream decisions,Source system delays,Decision latency / consumer trust,Medium,High,Agree freshness expectations and alerting,[Owner],[Date],Open
+[ID],[Risk/Assumption/Issue/Dependency],[Description],[Context],[Impact],[Likelihood],[Severity],[Response],[Owner],[Date],Open
