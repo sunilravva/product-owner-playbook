@@ -12,7 +12,7 @@ The goal is not to generate more documents. It is to help product professionals 
 
 - **68 original, copy-ready AI prompts** across the product lifecycle.
 - **Top 10 curated direct-prompt repositories** with links to actual prompt files and catalogues.
-- **10 role-specific AI agents** plus a multi-agent workflow.
+- **10 role-specific AI agent prompts** plus a multi-agent workflow.
 - **6 portable AI skills** and setup examples for ChatGPT, Claude Code, Cursor and GitHub Copilot.
 - **14 Markdown templates** and **8 Excel-compatible CSV templates** for everyday product work.
 - **12 learning modules** from role fundamentals to product leadership and AI products.
