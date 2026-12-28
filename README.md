@@ -8,6 +8,14 @@ A practical, community-oriented resource library for **Product Owners, Product M
 
 The goal is not to generate more documents. It is to help product professionals make better decisions, improve customer and business outcomes, and work effectively with design, engineering, data, risk and leadership.
 
+## At a glance
+
+- **60+ original, copy-ready AI prompts** across the product lifecycle.
+- **14 practical templates** covering product briefs, PRDs, roadmaps, stories, prioritisation, experiments, metrics, APIs and data products.
+- **12 learning modules** from role fundamentals to product leadership and AI products.
+- **5 practical exercises** using fictional banking, data and API scenarios.
+- Curated links to verified GitHub projects, official learning paths and product communities.
+
 ## Start here
 
 - [How to use this playbook](docs/GETTING-STARTED.md)
@@ -16,9 +24,14 @@ The goal is not to generate more documents. It is to help product professionals 
 - [Prompt writing guide](prompts/PROMPT-ENGINEERING-GUIDE.md)
 - [Templates and artefacts](templates/README.md)
 - [Training curriculum](training/README.md)
+- [Product Owner skills matrix](training/product-owner-skills-matrix.md)
+- [30-60-90 day learning plan](training/30-60-90-learning-plan.md)
+- [Capstone project guide](training/capstone-project-guide.md)
 - [Frameworks reference](frameworks/README.md)
 - [Curated external resources](resources/RESOURCE-DIRECTORY.md)
+- [Training and certifications](resources/TRAINING-AND-CERTIFICATIONS.md)
 - [Exercises and case studies](exercises/README.md)
+- [Responsible AI checklist](governance/RESPONSIBLE-AI.md)
 - [Contribution guide](CONTRIBUTING.md)
 
 ## Repository map
@@ -27,7 +40,7 @@ The goal is not to generate more documents. It is to help product professionals 
 |---|---|
 | `prompts/` | Reusable prompts for strategy, discovery, backlog, delivery, technology, data, analytics, leadership and career development |
 | `templates/` | PRD, product brief, roadmap, story, acceptance criteria, stakeholder map, decision log, experiment and metrics templates |
-| `training/` | Modular learning curriculum, exercises, reading paths and certification links |
+| `training/` | Modular learning curriculum, skills matrix, 30-60-90 plan, capstone guide and certification links |
 | `frameworks/` | Product discovery, prioritisation, strategy, delivery, metrics and architecture frameworks |
 | `resources/` | Curated GitHub projects, courses, communities, books and official learning resources |
 | `exercises/` | Practice scenarios, workshops, sample cases and assessment rubrics |
