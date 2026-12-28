@@ -1,0 +1,3 @@
+Initiative,Reach (period),Impact (0.25-3),Confidence (0-1),Effort (person-weeks),RICE Score,Evidence / Rationale,Risk / Constraint,Decision
+Example: improve document guidance,1000,2,0.7,4,=B2*C2*D2/E2,[Evidence],Confirm with research and risk partners,Review
+[Initiative],,,,,=IFERROR(B3*C3*D3/E3,0),[Evidence],[Constraint],[Decision]
