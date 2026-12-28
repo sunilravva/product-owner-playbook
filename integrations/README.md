@@ -22,6 +22,10 @@ The prompts, role agents and skills are tool-neutral. The platform notes below a
 - Attach only approved, non-sensitive reference material.
 - Start with [ChatGPT setup notes](CHATGPT.md).
 
+## GitHub Copilot
+
+Use the repository-level [Copilot instructions](../.github/copilot-instructions.md) as a baseline for product work inside this repository. See [Copilot setup notes](COPILOT.md).
+
 ## Other assistants
 
 The skills are plain Markdown. Adapt them for Gemini, Copilot, Codex or another tool that supports persistent instructions or reusable skill files. Confirm the current platform's supported directory and syntax.
