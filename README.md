@@ -1,38 +1,44 @@
 # Product Owner & Product Manager Playbook
 
 [![GitHub stars](https://img.shields.io/github/stars/sunilravva/product-owner-playbook?style=social)](https://github.com/sunilravva/product-owner-playbook)
-[![License: CC BY 4.0](https://img.shields.io/badge/Content-CC%20BY%204.0-lightgrey.svg)](LICENSE)
+[![Content licence: CC BY 4.0](https://img.shields.io/badge/Content-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-A practical, community-oriented resource library for **Product Owners, Product Managers, Product Leaders and technology teams**. It brings together reusable AI prompts, role playbooks, delivery templates, training paths, product frameworks, exercises and carefully attributed external resources.
+A practical, community-oriented resource library for **Product Owners, Product Managers, Product Leaders and technology teams**. It brings together reusable AI prompts, role agents, portable skills, delivery templates, learning paths, frameworks, banking and fintech case studies, and carefully attributed external resources.
 
 The goal is not to generate more documents. It is to help product professionals make better decisions, improve customer and business outcomes, and work effectively with design, engineering, data, risk and leadership.
 
 ## At a glance
 
-- **60+ original, copy-ready AI prompts** across the product lifecycle.
-- **14 practical templates** covering product briefs, PRDs, roadmaps, stories, prioritisation, experiments, metrics, APIs and data products.
+- **68 original, copy-ready AI prompts** across the product lifecycle.
+- **Top 10 curated direct-prompt repositories** with links to actual prompt files and catalogues.
+- **10 role-specific AI agents** plus a multi-agent workflow.
+- **6 portable AI skills** and setup examples for ChatGPT, Claude Code, Cursor and GitHub Copilot.
+- **14 Markdown templates** and **8 Excel-compatible CSV templates** for everyday product work.
 - **12 learning modules** from role fundamentals to product leadership and AI products.
-- **5 practical exercises** using fictional banking, data and API scenarios.
-- Curated links to verified GitHub projects, official learning paths and product communities.
+- **6 fictional banking and fintech case studies** plus practical exercises and peer-review workshops.
 
 ## Start here
 
 - [How to use this playbook](docs/GETTING-STARTED.md)
 - [Product role operating model](docs/PRODUCT-ROLE-OPERATING-MODEL.md)
 - [AI prompt library](prompts/README.md)
-- [Copy-ready external AI prompt repositories: Top 10](resources/COPY-READY-AI-PROMPT-REPOSITORIES.md)
-- [Prompt writing guide](prompts/PROMPT-ENGINEERING-GUIDE.md)
-- [Templates and artefacts](templates/README.md)
+- [Top 10 copy-ready external AI prompt repositories](resources/COPY-READY-AI-PROMPT-REPOSITORIES.md)
+- [Reusable Product AI agents](agents/README.md)
+- [Portable AI skills](skills/README.md)
+- [AI assistant integrations](integrations/README.md)
+- [Templates and Office-ready downloads](templates/README.md)
 - [Training curriculum](training/README.md)
 - [Product Owner skills matrix](training/product-owner-skills-matrix.md)
 - [30-60-90 day learning plan](training/30-60-90-learning-plan.md)
 - [Capstone project guide](training/capstone-project-guide.md)
 - [Frameworks reference](frameworks/README.md)
+- [Banking and fintech case studies](case-studies/README.md)
 - [Curated external resources](resources/RESOURCE-DIRECTORY.md)
 - [Training and certifications](resources/TRAINING-AND-CERTIFICATIONS.md)
-- [Exercises and case studies](exercises/README.md)
+- [Practical exercises](exercises/README.md)
 - [Responsible AI checklist](governance/RESPONSIBLE-AI.md)
+- [2027 public launch checklist](launch/2027-NEW-YEAR-LAUNCH-CHECKLIST.md)
 - [Contribution guide](CONTRIBUTING.md)
 
 ## Repository map
@@ -40,12 +46,17 @@ The goal is not to generate more documents. It is to help product professionals 
 | Area | Contents |
 |---|---|
 | `prompts/` | Reusable prompts for strategy, discovery, backlog, delivery, technology, data, analytics, leadership and career development |
-| `templates/` | PRD, product brief, roadmap, story, acceptance criteria, stakeholder map, decision log, experiment and metrics templates |
-| `training/` | Modular learning curriculum, skills matrix, 30-60-90 plan, capstone guide and certification links |
-| `frameworks/` | Product discovery, prioritisation, strategy, delivery, metrics and architecture frameworks |
-| `resources/` | Curated GitHub projects, courses, communities, books and official learning resources |
-| `exercises/` | Practice scenarios, workshops, sample cases and assessment rubrics |
+| `agents/` | Role prompts for PO, PM, discovery, backlog, delivery, analytics, API, data, AI product and leadership |
+| `skills/` | Portable role skills and instructions |
+| `integrations/` | Setup guidance and instruction starters for ChatGPT, Claude Code, Cursor and Copilot |
+| `templates/` | PRD, product brief, roadmap, story, acceptance criteria, decision, experiment, metrics, API and data product templates |
+| `training/` | Modular learning curriculum, skills matrix, 30-60-90 plan and capstone guide |
+| `frameworks/` | Product discovery, prioritisation, strategy, delivery, metrics and technical product frameworks |
+| `case-studies/` | Fictional banking, fintech, data, API and AI product scenarios |
+| `resources/` | Curated GitHub prompt repositories, courses, communities and official learning resources |
+| `exercises/` | Practice scenarios, workshops and assessment rubrics |
 | `governance/` | Responsible AI, content quality, licensing and resource review standards |
+| `launch/` | New Year 2027 public launch checklist and announcement draft |
 
 ## Who is this for?
 
@@ -61,15 +72,15 @@ The goal is not to generate more documents. It is to help product professionals 
 
 Use AI to improve the quality and speed of thinking, not to outsource accountability. Validate facts, protect confidential information and keep human owners responsible for decisions.
 
-## How to use the prompts
+## How to use the prompts, agents and skills
 
-1. Choose the prompt closest to the job to be done.
+1. Choose the prompt or role closest to the job to be done.
 2. Supply the product context, audience, constraints and evidence.
 3. Ask the assistant to state assumptions and missing information.
 4. Review the output critically and validate facts with stakeholders.
 5. Record the decision, owner and expected outcome.
 
-Prompts are starting points, not guaranteed answers. Adapt them to your organisation, industry, regulatory environment and delivery model.
+Prompts and skills are starting points, not guaranteed answers. Adapt them to your organisation, industry, regulatory environment and delivery model.
 
 ## Curated links and attribution
 
