@@ -15,6 +15,13 @@ Use a framework to clarify a decision. Do not force every problem into a named m
 | Risk | Pre-mortem, FMEA, risk matrix | Risk ratings need rationale and owners |
 | Technology | ADRs, NFRs, API lifecycle, service-level objectives | Product and engineering decisions need joint ownership |
 
+## Detailed guides
+
+- [Prioritisation methods](prioritisation.md)
+- [Discovery methods](discovery.md)
+- [Product metrics](product-metrics.md)
+- [Technical fluency](technical-product.md)
+
 ## Quick definitions
 
 - **Jobs to Be Done:** understand progress a customer is trying to make in a particular context.
