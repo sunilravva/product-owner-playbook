@@ -4,6 +4,8 @@ This folder contains reusable role instructions that can be adapted to multiple 
 
 ## Included skills
 
+Claude Code-ready copies of these core skills are also available under [`.claude/skills/`](../.claude/skills/).
+
 - [Product Owner skill](product-owner/SKILL.md)
 - [Product Manager skill](product-manager/SKILL.md)
 - [Product Discovery skill](product-discovery/SKILL.md)
