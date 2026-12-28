@@ -1,0 +1,3 @@
+Product / Dataset,Domain Owner,Consumers,Use Case / Decision,Key Data Elements,Source / Authority,Freshness Expectation,Quality Rules,Lineage / Metadata,Access / Classification,Support / SLA,Adoption / Health Measure
+Customer profile data product,[Domain owner],Digital / analytics teams,Customer servicing context,[Attributes],[Authoritative source],[Use-case-specific target],"Completeness, validity, timeliness","Source → ingestion → transform → consumer",Approved purpose and role access,[Support route],"Active consumers; quality; freshness"
+[Data product],[Owner],[Consumers],[Use case],[Elements],[Source],[Expectation],[Rules],[Lineage],[Classification],[Support],[Measure]
