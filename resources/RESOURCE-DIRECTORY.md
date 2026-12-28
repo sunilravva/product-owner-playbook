@@ -4,22 +4,7 @@
 
 This directory points to external resources. It is intentionally curated rather than claiming to list every resource on the internet. Links in sections A and B were checked against GitHub on 2026-12-28. Course availability, pricing, provider content and licence terms can change, so confirm at the source before relying on or reusing material.
 
-## A. GitHub repositories in the owner's ecosystem
-
-These projects are separate repositories, not copied into this playbook. Some are works in progress; inspect each README for its current scope.
-
-| Repository | Potential value | Link |
-|---|---|---|
-| pm-skills | AI operating system / product management skills and workflows | https://github.com/sunilravva/pm-skills |
-| cursor-pm-course | Product management learning using Cursor workflows | https://github.com/sunilravva/cursor-pm-course |
-| Product-Agent-CoPilot | Product agent / copilot experimentation | https://github.com/sunilravva/Product-Agent-CoPilot |
-| pm-po-agent | Product Owner and PM agent workflows | https://github.com/sunilravva/pm-po-agent |
-| Product-Interview-Copilot | Product interview preparation and practice | https://github.com/sunilravva/Product-Interview-Copilot |
-| builders-bible | Builder and product creation resources | https://github.com/sunilravva/builders-bible |
-| build-better-think-broader | Product and technology thought leadership | https://github.com/sunilravva/build-better-think-broader |
-| awesome-agent-skills | Agent skill discovery (private repository; account access required) | https://github.com/sunilravva/awesome-agent-skills |
-
-## B. Verified external GitHub repositories
+## A. Verified external GitHub repositories
 
 The repositories below were confirmed to exist and their README files were reviewed on 2026-12-28. This confirms the repository and its broad purpose, not the quality or suitability of every included asset.
 
@@ -32,7 +17,7 @@ The repositories below were confirmed to exist and their README files were revie
 | Product Management Mentorship Portfolio (Cipher Michael) | Structured mentorship programme, weekly curriculum, portfolio projects, scenarios and templates. | https://github.com/ciphermichael/product-manager-mentorship-portfolio |
 | AI PM Prompt Library (Git with Charles) | Prompt collections for PRDs, user research, competitive analysis, strategy and feature specifications. | https://github.com/gitwith-charles/PM-AI-Prompt-Playbook |
 
-## C. Product Owner and Agile learning
+## B. Product Owner and Agile learning
 
 | Provider | Resource | Link |
 |---|---|---|
@@ -44,7 +29,7 @@ The repositories below were confirmed to exist and their README files were revie
 | GitLab | Product management handbook | https://handbook.gitlab.com/handbook/product/product-management/ |
 | GitLab | Product management learning and development | https://handbook.gitlab.com/handbook/product/product-management/learning-and-development/ |
 
-## D. Product strategy, discovery and leadership
+## C. Product strategy, discovery and leadership
 
 | Provider | Focus | Link |
 |---|---|---|
@@ -56,7 +41,7 @@ The repositories below were confirmed to exist and their README files were revie
 | Reforge | Advanced product and growth programmes | https://www.reforge.com/ |
 | ProductPlan | Roadmapping and product management resources | https://www.productplan.com/ |
 
-## E. Prompt engineering and AI product learning
+## D. Prompt engineering and AI product learning
 
 | Provider | Focus | Link |
 |---|---|---|
@@ -66,7 +51,7 @@ The repositories below were confirmed to exist and their README files were revie
 | Microsoft Learn | Generative AI learning paths | https://learn.microsoft.com/training/ |
 | DeepLearning.AI | Short courses on generative AI and AI engineering | https://www.deeplearning.ai/short-courses/ |
 
-## F. Data, platform and technical product learning
+## E. Data, platform and technical product learning
 
 | Provider | Focus | Link |
 |---|---|---|
