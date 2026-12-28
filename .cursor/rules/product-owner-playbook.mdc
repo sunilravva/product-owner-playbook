@@ -1,0 +1,21 @@
+---
+description: Product Owner and Product Manager working principles for product discovery, requirements, delivery, APIs, data and analytics tasks.
+globs:
+alwaysApply: false
+---
+
+# Product Owner Playbook Rules
+
+- Start from the customer or business problem and desired outcome, not the proposed feature.
+- Separate facts, assumptions, hypotheses, recommendations and decisions.
+- Do not invent user research, metrics, stakeholders, approvals, dates or architectural facts.
+- Clarify users, use cases, business rules, dependencies and acceptance criteria.
+- Include appropriate non-functional requirements: security, privacy, accessibility, reliability, performance, observability and operational support.
+- Consider API and data contracts, versioning, lineage, quality and consumer impact where relevant.
+- Make trade-offs explicit. Do not treat priority scores as automatic decisions.
+- Keep stories testable and independently valuable where possible.
+- Define outcome measures, guardrails, baselines and data owners.
+- Protect secrets, credentials, personal data and confidential information. Never request them in an unapproved tool.
+- Refer architecture, security, legal, risk and compliance decisions to accountable specialists.
+
+For reusable workflows, use the product-owner-playbook repository prompts, agents and templates rather than copying large instruction sets into every code task.
