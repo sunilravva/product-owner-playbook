@@ -1,5 +1,7 @@
 # Curated Product Owner and Product Manager resource directory
 
+**Looking specifically for direct copy/paste prompts?** Go to the dedicated [Top 10 Copy-ready AI Prompt Repositories](COPY-READY-AI-PROMPT-REPOSITORIES.md), which links to actual Markdown prompt files and prompt catalogues.
+
 This directory points to external resources. It is intentionally curated rather than claiming to list every resource on the internet. Links in sections A and B were checked against GitHub on 2026-12-28. Course availability, pricing, provider content and licence terms can change, so confirm at the source before relying on or reusing material.
 
 ## A. GitHub repositories in the owner's ecosystem
