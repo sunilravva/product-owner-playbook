@@ -22,6 +22,7 @@ This is a modular self-study path. It combines practical work with external lear
 ## Advanced AI Product Management track
 
 - [Advanced AI Product Management Curriculum](AI-PRODUCT-MANAGEMENT-CURRICULUM.md)
+- [AI Product Management Playbook and labs](../ai-product-management/README.md)
 - [AI Product Management Playbook](../ai-product-management/README.md)
 
 ## Supporting learning assets
