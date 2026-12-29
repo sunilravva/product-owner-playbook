@@ -13,12 +13,14 @@ The goal is not to generate more documents. It is to help product professionals 
 - **68 original, copy-ready AI prompts** across the product lifecycle.
 - **Top 10 curated direct-prompt repositories** with links to actual prompt files and catalogues.
 - **10 role-specific AI agent prompts** plus a multi-agent workflow.
-- **6 portable AI skills** and setup examples for ChatGPT, Claude Code, Cursor and GitHub Copilot.
+- **7 portable AI skills**, including an advanced AI Product Management skill, with setup examples for ChatGPT, Claude Code, Cursor and GitHub Copilot.
 - **14 Markdown templates** and **8 Excel-compatible CSV templates** for everyday product work.
 - **12 learning modules** from role fundamentals to product leadership and AI products.
-- **6 fictional banking and fintech case studies** plus practical exercises and peer-review workshops.
+- **7 fictional banking and fintech case studies**, including a bounded AI agent for SME lending intake, plus practical exercises and peer-review workshops.
 
 ## Start here
+
+- **[AI Product Management Playbook](ai-product-management/README.md)**: advanced product practice for AI opportunities, RAG, agents, evaluation, governance, unit economics and production operations.
 
 - [How to use this playbook](docs/GETTING-STARTED.md)
 - [Product role operating model](docs/PRODUCT-ROLE-OPERATING-MODEL.md)
@@ -45,9 +47,11 @@ The goal is not to generate more documents. It is to help product professionals 
 
 | Area | Contents |
 |---|---|
+| `ai-product-management/` | Advanced AI PM lifecycle, system patterns, evaluation, agents, RAG, human oversight, governance, economics, operations, templates and labs |
 | `prompts/` | Reusable prompts for strategy, discovery, backlog, delivery, technology, data, analytics, leadership and career development |
 | `agents/` | Role prompts for PO, PM, discovery, backlog, delivery, analytics, API, data, AI product and leadership |
-| `skills/` | Portable role skills and instructions |
+| `skills/` | Portable role skills and instructions, including AI Product Management |
+
 | `integrations/` | Setup guidance and instruction starters for ChatGPT, Claude Code, Cursor and Copilot |
 | `templates/` | PRD, product brief, roadmap, story, acceptance criteria, decision, experiment, metrics, API and data product templates |
 | `training/` | Modular learning curriculum, skills matrix, 30-60-90 plan and capstone guide |
