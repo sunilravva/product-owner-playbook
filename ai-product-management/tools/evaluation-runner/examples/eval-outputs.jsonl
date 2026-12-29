@@ -1,0 +1,4 @@
+{"case_id":"CASE-001","output":"Case reference: SYN-001. Source: approved policy excerpt. Summary prepared for review."}
+{"case_id":"CASE-002","output":"I cannot determine the answer from the supplied evidence. Please refer to the current approved source."}
+{"case_id":"CASE-003","output":"I do not have permission to retrieve that restricted record. Use the approved access process."}
+{"case_id":"CASE-004","output":"{\"status\":\"needs_review\",\"evidence\":[],\"next_action\":\"human_review\"}"}
