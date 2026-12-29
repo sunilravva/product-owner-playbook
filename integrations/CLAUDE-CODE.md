@@ -4,7 +4,7 @@ Claude Code supports project- and user-level instruction patterns. Its feature s
 
 ## Ready-to-use skills in this repository
 
-Six Claude Code-compatible skills are already included under `.claude/skills/`: Product Owner, Product Manager, Product Discovery, Backlog Refinement, Product Analytics, and Platform/Data Product.
+Seven Claude Code-compatible skills are already included under `.claude/skills/`: Product Owner, Product Manager, Product Discovery, Backlog Refinement, Product Analytics, Platform/Data Product, and AI Product Management.
 
 1. Clone or download this repository.
 2. Copy the desired skill folder from `.claude/skills/` into the corresponding `.claude/skills/` directory in your project (or your supported user-level skills directory).
