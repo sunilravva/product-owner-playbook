@@ -10,17 +10,18 @@ The goal is not to generate more documents. It is to help product professionals 
 
 ## At a glance
 
-- **68 original, copy-ready AI prompts** across the product lifecycle.
+- **68 core AI prompts plus 22 advanced AI Product Management prompts** for complex product workflows.
 - **Top 10 curated direct-prompt repositories** with links to actual prompt files and catalogues.
 - **10 role-specific AI agent prompts** plus a multi-agent workflow.
 - **7 portable AI skills**, including an advanced AI Product Management skill, with setup examples for ChatGPT, Claude Code, Cursor and GitHub Copilot.
-- **14 Markdown templates** and **8 Excel-compatible CSV templates** for everyday product work.
-- **12 learning modules** from role fundamentals to product leadership and AI products.
+- **24+ Markdown templates** and **8+ Excel-compatible CSV templates**, including AI PRDs, evaluation plans, agent specifications and risk registers.
+- **12 core learning modules** plus an **8-module advanced AI Product Management curriculum**.
 - **7 fictional banking and fintech case studies**, including a bounded AI agent for SME lending intake, plus practical exercises and peer-review workshops.
 
 ## Start here
 
 - **[AI Product Management Playbook](ai-product-management/README.md)**: advanced product practice for AI opportunities, RAG, agents, evaluation, governance, unit economics and production operations.
+- **[AI Evaluation Runner](ai-product-management/tools/evaluation-runner/README.md)**: a dependency-free Python starter for deterministic checks on captured AI outputs.
 
 - [How to use this playbook](docs/GETTING-STARTED.md)
 - [Product role operating model](docs/PRODUCT-ROLE-OPERATING-MODEL.md)
