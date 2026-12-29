@@ -12,9 +12,12 @@ Claude Code-ready copies of these core skills are also available under [`.claude
 - [Backlog Refinement skill](backlog-refinement/SKILL.md)
 - [Product Analytics skill](product-analytics/SKILL.md)
 - [API and Data Product skill](platform-data-product/SKILL.md)
+- [AI Product Management skill](ai-product-management/SKILL.md)
 
 ## How to use
 
 Copy the relevant skill folder into your assistant's supported skills or project-instructions location. If the tool does not support persistent skills, paste the skill into the conversation before the task. Platform setup notes are in [integrations](../integrations/README.md).
 
 These are human-reviewed instruction files, not executable agents. Tool-specific workflows and availability can change, so check the platform's current documentation.
+
+The advanced [AI Product Management Playbook](../ai-product-management/README.md) contains lifecycle guidance, templates, evaluation labs and release gates.
