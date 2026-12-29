@@ -19,6 +19,11 @@ This is a modular self-study path. It combines practical work with external lear
 | 11. Data and AI products | Data contracts, AI evaluation, governance and operations | Data/AI product canvas |
 | 12. Product leadership | Operating models, portfolio strategy and coaching | 90-day leadership plan |
 
+## Advanced AI Product Management track
+
+- [Advanced AI Product Management Curriculum](AI-PRODUCT-MANAGEMENT-CURRICULUM.md)
+- [AI Product Management Playbook](../ai-product-management/README.md)
+
 ## Supporting learning assets
 
 - [Product Owner and PM skills matrix](product-owner-skills-matrix.md)
