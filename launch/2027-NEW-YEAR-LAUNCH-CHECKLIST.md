@@ -13,11 +13,14 @@ The repository is public and has a populated first release. This checklist is de
 - [x] Original prompt library, templates, frameworks and role operating model published.
 - [x] Direct links to external copy-ready AI prompt repositories added.
 - [x] Role agents and portable skills published.
+- [x] Advanced AI Product Management track added with lifecycle, use-case decisions, system patterns, evaluation, RAG, agentic design, oversight, governance, economics and operations.
+- [x] Deterministic AI output evaluation runner added and smoke-tested in GitHub Actions.
+- [x] AI PM case studies, training curriculum and competency matrix added.
 - [x] ChatGPT, Claude Code, Cursor and GitHub Copilot setup guidance added.
 - [x] Fictional banking and fintech case studies added.
 - [x] Excel-compatible CSV and Word/PowerPoint-ready template sources added.
 - [x] Training curriculum, skills matrix, 30-60-90 plan and capstone guide added.
-- [ ] Review all external links and sample prompt links in a browser.
+- [ ] Review all external links and sample prompt links in a browser, including the new AI Product Management reference library.
 - [ ] Check all markdown relative links from the repository root.
 - [ ] Review text for typos, duplicated sections and outdated counts.
 
