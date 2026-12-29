@@ -14,7 +14,7 @@ These are role prompts for AI assistants. Each file can be copied into a system/
 | Product Analytics Partner | Metrics, funnel analysis and benefits | [product-analytics-partner.md](product-analytics-partner.md) |
 | API and Platform Product Owner | API/platform strategy and developer experience | [api-platform-product-owner.md](api-platform-product-owner.md) |
 | Data Product Owner | Data contracts, quality, lineage and adoption | [data-product-owner.md](data-product-owner.md) |
-| AI Product Manager | AI use cases, requirements, evaluation and governance | [ai-product-manager.md](ai-product-manager.md) |
+| AI Product Manager | AI use cases, system patterns, evaluation, agents, governance, economics and production | [ai-product-manager.md](ai-product-manager.md) |
 | Product Leadership Coach | Portfolio, operating models and leadership | [product-leadership-coach.md](product-leadership-coach.md) |
 | Multi-agent Product Workflow | Chain the agents around a decision or initiative | [multi-agent-workflow.md](multi-agent-workflow.md) |
 
@@ -39,3 +39,5 @@ These are role prompts for AI assistants. Each file can be copied into a system/
 ## Platform setup
 
 See [integration guides](../integrations/README.md) for Claude Code, Cursor and ChatGPT. For portable skill instructions, see [skills/](../skills/README.md).
+
+For the complete advanced AI Product Management track, see [ai-product-management/](../ai-product-management/README.md).
