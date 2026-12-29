@@ -46,11 +46,13 @@ Most AI PM material stops at "write an AI PRD" or "generate user stories". This 
 - [AI Observability and Operations](AI-OBSERVABILITY-OPERATIONS.md)
 - [AI Release Gates](AI-RELEASE-GATES.md)
 - [AI Product Management Competency Matrix](AI-PM-COMPETENCY-MATRIX.md)
+- [Reference Library](REFERENCE-LIBRARY.md)
 - [Advanced AI Product Management Curriculum](../training/AI-PRODUCT-MANAGEMENT-CURRICULUM.md)
 
 ## Practical toolkit
 
 - [Advanced AI PM prompts](PROMPT-LIBRARY.md)
+- [AI template index](templates/README.md)
 - [AI Product Canvas](templates/AI-PRODUCT-CANVAS.md)
 - [AI PRD template](templates/AI-PRD-TEMPLATE.md)
 - [Evaluation plan template](templates/AI-EVALUATION-PLAN.md)
@@ -68,6 +70,8 @@ Most AI PM material stops at "write an AI PRD" or "generate user stories". This 
 - [AI agent for SME lending intake](../case-studies/ai-agent-sme-lending-intake.md)
 - [AI product evaluation lab](labs/AI-PRODUCT-EVALUATION-LAB.md)
 - [Agent product design lab](labs/AGENT-PRODUCT-DESIGN-LAB.md)
+- [All labs](labs/README.md)
+- [Deterministic evaluation runner](tools/evaluation-runner/README.md)
 
 All scenarios and datasets in this section are fictional and intended for learning. Do not use real customer, employee, transaction or production data.
 
