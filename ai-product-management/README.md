@@ -46,6 +46,7 @@ Most AI PM material stops at "write an AI PRD" or "generate user stories". This 
 - [AI Observability and Operations](AI-OBSERVABILITY-OPERATIONS.md)
 - [AI Release Gates](AI-RELEASE-GATES.md)
 - [AI Product Management Competency Matrix](AI-PM-COMPETENCY-MATRIX.md)
+- [Advanced AI Product Management Curriculum](../training/AI-PRODUCT-MANAGEMENT-CURRICULUM.md)
 
 ## Practical toolkit
 
