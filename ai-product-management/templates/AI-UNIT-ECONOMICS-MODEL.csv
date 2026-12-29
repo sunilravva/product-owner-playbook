@@ -1,0 +1,4 @@
+scenario,monthly_tasks,success_rate,model_cost_per_attempt,retrieval_and_tool_cost_per_attempt,human_review_rate,human_minutes_per_review,human_cost_per_hour,platform_fixed_cost_monthly,retries_cost_monthly,successful_tasks,total_model_cost,total_retrieval_tool_cost,total_human_review_cost,total_cost,cost_per_successful_task
+Illustrative baseline,10000,0.80,0.02,0.01,0.25,3,30,1000,200,=B2*C2,=B2*D2,=B2*E2,=B2*F2*G2/60*H2,=L2+M2+N2+I2+J2,=IFERROR(O2/K2,0)
+Low usage,[tasks],[rate],[cost],[cost],[rate],[minutes],[hourly cost],[fixed cost],[retries],=B3*C3,=B3*D3,=B3*E3,=B3*F3*G3/60*H3,=L3+M3+N3+I3+J3,=IFERROR(O3/K3,0)
+High usage,[tasks],[rate],[cost],[cost],[rate],[minutes],[hourly cost],[fixed cost],[retries],=B4*C4,=B4*D4,=B4*E4,=B4*F4*G4/60*H4,=L4+M4+N4+I4+J4,=IFERROR(O4/K4,0)
