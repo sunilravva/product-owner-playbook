@@ -1,5 +1,7 @@
 # AI Product Management Playbook
 
+[![Evaluation runner smoke test](https://github.com/sunilravva/product-owner-playbook/actions/workflows/ai-product-eval-smoke-test.yml/badge.svg)](https://github.com/sunilravva/product-owner-playbook/actions/workflows/ai-product-eval-smoke-test.yml) [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](tools/evaluation-runner/README.md)
+
 **From AI idea to trusted, measurable product in production.**
 
 This is the advanced track of the Product Owner & Product Manager Playbook. It is for product professionals who need to make real product decisions about generative AI, LLM applications, retrieval-augmented generation (RAG), AI-enabled workflows and agentic systems.
@@ -71,7 +73,7 @@ Most AI PM material stops at "write an AI PRD" or "generate user stories". This 
 - [AI product evaluation lab](labs/AI-PRODUCT-EVALUATION-LAB.md)
 - [Agent product design lab](labs/AGENT-PRODUCT-DESIGN-LAB.md)
 - [All labs](labs/README.md)
-- [Deterministic evaluation runner](tools/evaluation-runner/README.md)
+- [Deterministic evaluation runner](tools/evaluation-runner/README.md) — smoke-tested in GitHub Actions; see [workflow run](https://github.com/sunilravva/product-owner-playbook/actions/runs/52566558049)
 
 All scenarios and datasets in this section are fictional and intended for learning. Do not use real customer, employee, transaction or production data.
 
