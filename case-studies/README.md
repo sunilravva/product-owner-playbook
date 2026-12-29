@@ -12,6 +12,7 @@ All scenarios in this folder are **fictional composites created for learning**. 
 | [Customer 360 data product](customer-360-data-product.md) | Inconsistent definitions, freshness and lineage | Data product ownership, quality, platform adoption |
 | [Enterprise API platform adoption](enterprise-api-platform-adoption.md) | Low reuse and slow developer onboarding | API product management, developer experience, platform strategy |
 | [SME lending journey](sme-lending-journey.md) | Incomplete applications and slow decisions | Service design, discovery, data, risk and outcome measurement |
+| [AI agent for SME lending intake](ai-agent-sme-lending-intake.md) | Bounded AI agent for document completeness and case preparation | Agent design, tool permissions, human oversight and evaluation |
 
 ## How to use a case
 
